@@ -1,6 +1,6 @@
 # Incremental value of Koopmans-based reactivity descriptors for *Helicobacter pylori* urease inhibitor classification under scaffold-based validation
 
-Data, code and results accompanying the manuscript by Natalia Morales, Javier Farías-Abarca, Elizabeth Valdés-Muñoz, Manuel I. Osorio, Osvaldo Yáñez and Daniel Bustos.
+Data, code and results accompanying the manuscript by Natalia Morales, Javier Farías-Abarca, Elizabeth Valdés-Muñoz, Camila Flores-Morales, Manuel I. Osorio, Osvaldo Yáñez and Daniel Bustos.
 
 ## Summary
 
